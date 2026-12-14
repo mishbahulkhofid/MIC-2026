@@ -1,0 +1,32 @@
+{
+  "name": "jakarta-salary-calculator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxi dev",
+    "build": "nuxi generate",
+    "generate": "nuxi generate",
+    "preview": "nuxi preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "npx playwright test",
+    "deploy": "gh-pages -d .output/public"
+  },
+  "devDependencies": {
+    "@nuxtjs/color-mode": "^4.0.0",
+    "@nuxtjs/sitemap": "^8.0.15",
+    "@nuxtjs/tailwindcss": "^6.13.2",
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^25.6.0",
+    "gh-pages": "^6.3.0",
+    "nuxt": "^3.16.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0",
+    "vue-tsc": "^2.2.0"
+  },
+  "dependencies": {
+    "echarts": "^6.0.0",
+    "html-to-image": "^1.11.13",
+    "vue-echarts": "^8.0.1"
+  }
+}
